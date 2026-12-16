@@ -493,7 +493,7 @@ body { font-family: 'Inter', sans-serif; color: var(--text); overflow-x: hidden;
   <div class="container">
     <div class="topbar-left">
       <a href="tel:+918901484127" class="topbar-item"><i class="fas fa-phone"></i> +91 89014 84127</a>
-      <a href="mailto:munish.goyal@takshilajagadhri.com" class="topbar-item"><i class="fas fa-envelope"></i> munish.goyal@takshilajagadhri.com</a>
+      <a href="mailto:munishgoyal.mg@gmail.com" class="topbar-item"><i class="fas fa-envelope"></i> munishgoyal.mg@gmail.com</a>
       <span class="topbar-item"><i class="fas fa-map-marker-alt"></i> C4, 2203, Sri Nagar Colony, Civil Lines, Jagadhri</span>
     </div>
     <div class="topbar-right">
@@ -872,7 +872,7 @@ body { font-family: 'Inter', sans-serif; color: var(--text); overflow-x: hidden;
         </div>
         <div class="contact-item">
           <div class="contact-item-icon"><i class="fas fa-envelope"></i></div>
-          <div class="contact-item-text"><strong>Email Us</strong><a href="mailto:munish.goyal@takshilajagadhri.com">munish.goyal@takshilajagadhri.com</a></div>
+          <div class="contact-item-text"><strong>Email Us</strong><a href="mailto:munishgoyal.mg@gmail.com">munishgoyal.mg@gmail.com</a></div>
         </div>
         <div class="contact-item">
           <div class="contact-item-icon"><i class="fas fa-map-marker-alt"></i></div>
@@ -907,7 +907,7 @@ body { font-family: 'Inter', sans-serif; color: var(--text); overflow-x: hidden;
       </div>
       <div class="info-card">
         <div class="info-icon"><i class="fas fa-envelope"></i></div>
-        <div class="info-content"><strong>Email</strong><a href="mailto:munish.goyal@takshilajagadhri.com">munish.goyal@takshilajagadhri.com</a></div>
+        <div class="info-content"><strong>Email</strong><a href="mailto:munishgoyal.mg@gmail.com">munishgoyal.mg@gmail.com</a></div>
       </div>
       <div class="info-card">
         <div class="info-icon"><i class="fas fa-clock"></i></div>
@@ -955,7 +955,8 @@ body { font-family: 'Inter', sans-serif; color: var(--text); overflow-x: hidden;
             </div>
           </div>
           <div class="form-group"><label>Message / Query</label><textarea name="message" placeholder="Any specific questions or requirements..."></textarea></div>
-          <button type="submit" class="form-submit"><i class="fas fa-paper-plane"></i> Submit Enquiry</button>
+          <button type="submit" class="form-submit"><i class="fab fa-whatsapp"></i> Send Enquiry on WhatsApp</button>
+          <p style="font-size:13px;color:var(--gray);text-align:center;margin-top:12px;">WhatsApp opens with your details filled in. Press Send there to reach us.</p>
         </form>
       </div>
     </div>
@@ -1005,7 +1006,7 @@ body { font-family: 'Inter', sans-serif; color: var(--text); overflow-x: hidden;
         <ul>
           <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Takshshila+Jagadhri%2C+Jagadhri%2C+Haryana+135003" target="_blank" rel="noopener"><i class="fas fa-map-marker-alt"></i> C4, 2203, Sri Nagar Colony, Civil Lines, Jagadhri</a></li>
           <li><a href="tel:+918901484127"><i class="fas fa-phone"></i> +91 89014 84127</a></li>
-          <li><a href="mailto:munish.goyal@takshilajagadhri.com"><i class="fas fa-envelope"></i> munish.goyal@takshilajagadhri.com</a></li>
+          <li><a href="mailto:munishgoyal.mg@gmail.com"><i class="fas fa-envelope"></i> munishgoyal.mg@gmail.com</a></li>
           <li><a><i class="fas fa-clock"></i> Mon–Sat: 10 AM – 7 PM<br>Sun: 8 AM – 12 PM</a></li>
           <li><a href="https://wa.me/918901484127"><i class="fab fa-whatsapp"></i> WhatsApp Us</a></li>
         </ul>
@@ -1071,37 +1072,36 @@ async function handleSubmit(e) {
   e.preventDefault();
   const form = e.target;
   const btn  = form.querySelector('.form-submit');
-  // Stored by Netlify Forms (form name: "enquiry")
+  const label = btn.innerHTML;
+  const v = n => form.elements[n].value.trim();
+  const spam = v('bot-field') !== '';
   const body = new URLSearchParams(new FormData(form)).toString();
+  const text = [
+    '*New enquiry from the website*',
+    'Student: ' + v('name'),
+    'Parent: ' + v('parentName'),
+    'Mobile: ' + v('mobile'),
+    v('email') && 'Email: ' + v('email'),
+    'Class: ' + v('class'),
+    'Course: ' + v('course'),
+    v('message') && 'Message: ' + v('message')
+  ].filter(Boolean).join('\n');
+  const url = 'https://wa.me/918901484127?text=' + encodeURIComponent(text);
+  // Must open directly inside the click, or browsers block it as a pop-up
+  const chat = spam ? null : window.open(url, '_blank');
   btn.disabled = true;
-  btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Submitting…';
+  btn.innerHTML = '<i class="fab fa-whatsapp"></i> Now press Send in WhatsApp';
+  // Backup copy in Netlify Forms (form name: "enquiry")
   try {
-    const resp = await fetch('/', {
+    await fetch('/', {
       method: 'POST',
       headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-      body
+      body,
+      keepalive: true
     });
-    if (resp.ok) {
-      btn.innerHTML = '<i class="fas fa-check"></i> Enquiry Submitted! We\'ll call you within 2 hours.';
-      btn.style.background = '#10B981';
-      setTimeout(() => {
-        btn.innerHTML = '<i class="fas fa-paper-plane"></i> Submit Enquiry';
-        btn.style.background = '';
-        btn.disabled = false;
-        form.reset();
-      }, 5000);
-    } else {
-      throw new Error('server');
-    }
-  } catch {
-    btn.innerHTML = '<i class="fas fa-exclamation-circle"></i> Submission failed — please call +91 89014 84127.';
-    btn.style.background = '#EF4444';
-    btn.disabled = false;
-    setTimeout(() => {
-      btn.innerHTML = '<i class="fas fa-paper-plane"></i> Submit Enquiry';
-      btn.style.background = '';
-    }, 3500);
-  }
+  } catch {}
+  if (!chat && !spam) { window.location.href = url; return; }
+  setTimeout(() => { btn.innerHTML = label; btn.disabled = false; }, 8000);
 }
 
 // Scroll reveal (simple)
