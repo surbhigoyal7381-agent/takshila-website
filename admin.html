@@ -3,18 +3,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Takshila Admin Panel</title>
+<link rel="icon" type="image/png" href="favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,500&display=swap" rel="stylesheet">
+<title>Takshshila Admin Panel</title>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 <style>
 *{margin:0;padding:0;box-sizing:border-box;}
-:root{--red:#CC2222;--blue:#1B3DA0;--dark:#0A1A5C;--gold:#FFD700;--text:#1A2340;--gray:#6B7280;--border:#E5EAF2;--bg:#F4F7FC;--success:#10B981;--danger:#EF4444;--warning:#F59E0B;--sw:260px;}
-body{font-family:'Segoe UI',system-ui,sans-serif;color:var(--text);background:var(--bg);}
+:root{--red:#C8102E;--blue:#0F2A5C;--dark:#0F2A5C;--gold:#D4A237;--text:#0F2A5C;--gray:#6B7280;--border:#E8E3D8;--bg:#F5F2EB;--success:#10B981;--danger:#EF4444;--warning:#F59E0B;--sw:260px;}
+body{font-family:'Inter','Segoe UI',system-ui,sans-serif;color:var(--text);background:var(--bg);}
 
 /* LOGIN */
 #login-page{min-height:100vh;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--dark) 0%,var(--blue) 100%);}
 .login-card{background:#fff;border-radius:20px;padding:48px 40px;width:100%;max-width:420px;box-shadow:0 20px 60px rgba(0,0,0,.2);}
 .login-logo{text-align:center;margin-bottom:32px;}
-.login-logo img{height:56px;}
+.login-logo img{width:170px;height:auto;}
 .login-logo h1{font-size:18px;font-weight:700;color:var(--blue);margin-top:10px;}
 .login-logo p{font-size:12px;color:var(--gray);margin-top:3px;}
 .f-group{margin-bottom:18px;}
@@ -22,25 +24,25 @@ body{font-family:'Segoe UI',system-ui,sans-serif;color:var(--text);background:va
 .f-group input{width:100%;padding:11px 14px;border:1.5px solid var(--border);border-radius:8px;font-size:14px;outline:none;transition:border .3s;}
 .f-group input:focus{border-color:var(--blue);}
 .login-btn{width:100%;padding:13px;background:var(--red);color:#fff;border:none;border-radius:8px;font-size:15px;font-weight:700;cursor:pointer;transition:background .2s;}
-.login-btn:hover{background:#991a1a;}
+.login-btn:hover{background:#8E0B20;}
 .err-msg{background:#fef2f2;color:var(--danger);border:1px solid #fecaca;border-radius:8px;padding:9px 14px;font-size:13px;margin-bottom:14px;display:none;}
 
 /* DASHBOARD */
 #dashboard{display:none;min-height:100vh;}
 .sidebar{position:fixed;top:0;left:0;width:var(--sw);height:100vh;background:var(--dark);display:flex;flex-direction:column;overflow-y:auto;z-index:100;}
 .sb-head{padding:22px 18px;border-bottom:1px solid rgba(255,255,255,.08);}
-.sb-head img{height:42px;}
+.sb-head img{width:150px;height:auto;display:block;}
 .sb-head p{color:rgba(255,255,255,.45);font-size:11px;margin-top:5px;letter-spacing:1px;text-transform:uppercase;}
 .sb-nav{padding:12px 0;flex:1;}
 .nav-item{display:flex;align-items:center;gap:11px;padding:11px 18px;color:rgba(255,255,255,.6);font-size:14px;font-weight:500;cursor:pointer;transition:all .2s;border-left:3px solid transparent;}
 .nav-item:hover{color:#fff;background:rgba(255,255,255,.05);}
-.nav-item.active{color:#fff;background:rgba(204,34,34,.18);border-left-color:var(--red);}
+.nav-item.active{color:#fff;background:rgba(200,16,46,.18);border-left-color:#F7931E;}
 .nav-item i{width:17px;text-align:center;font-size:14px;}
 .sb-foot{padding:14px 18px;border-top:1px solid rgba(255,255,255,.08);}
 .logout-btn{display:flex;align-items:center;gap:10px;color:rgba(255,255,255,.5);font-size:14px;cursor:pointer;background:none;border:none;width:100%;transition:color .2s;}
 .logout-btn:hover{color:#fff;}
-.portal-sb{display:flex;align-items:center;gap:10px;color:rgba(255,215,0,.85);font-size:13px;font-weight:600;text-decoration:none;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.08);margin-bottom:10px;transition:color .2s;}
-.portal-sb:hover{color:#FFD700;}
+.portal-sb{display:flex;align-items:center;gap:10px;color:rgba(212,162,55,.85);font-size:13px;font-weight:600;text-decoration:none;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.08);margin-bottom:10px;transition:color .2s;}
+.portal-sb:hover{color:#D4A237;}
 
 .main{margin-left:var(--sw);min-height:100vh;}
 .topbar{background:#fff;padding:14px 28px;border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;position:sticky;top:0;z-index:50;}
@@ -75,7 +77,7 @@ body{font-family:'Segoe UI',system-ui,sans-serif;color:var(--text);background:va
 /* BUTTONS */
 .btn{display:inline-flex;align-items:center;gap:7px;padding:9px 18px;border-radius:7px;font-size:14px;font-weight:600;cursor:pointer;border:none;transition:all .2s;text-decoration:none;font-family:inherit;}
 .btn-primary{background:var(--red);color:#fff;}
-.btn-primary:hover{background:#991a1a;}
+.btn-primary:hover{background:#8E0B20;}
 .btn-blue{background:var(--blue);color:#fff;}
 .btn-blue:hover{background:var(--dark);}
 .btn-success{background:var(--success);color:#fff;}
@@ -112,9 +114,9 @@ body{font-family:'Segoe UI',system-ui,sans-serif;color:var(--text);background:va
 .tbl td{padding:9px 11px;font-size:14px;border-bottom:1px solid var(--border);vertical-align:middle;}
 .tbl tr:hover td{background:#fafafa;}
 .badge{display:inline-block;padding:2px 10px;border-radius:20px;font-size:11px;font-weight:700;letter-spacing:.5px;text-transform:uppercase;}
-.badge-jee{background:rgba(27,61,160,.1);color:var(--blue);}
+.badge-jee{background:rgba(15,42,92,.1);color:var(--blue);}
 .badge-neet{background:rgba(16,185,129,.1);color:#059669;}
-.badge-adv{background:rgba(204,34,34,.1);color:var(--red);}
+.badge-adv{background:rgba(200,16,46,.1);color:var(--red);}
 
 /* ITEM CARDS */
 .items-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px;}
@@ -170,15 +172,14 @@ input:checked+.sl:before{transform:translateX(18px);}
 <div id="login-page">
   <div class="login-card">
     <div class="login-logo">
-      <img src="FINALLOGO.png" alt="Takshila" onerror="this.style.display='none'">
+      <img src="logo-stacked.png" alt="Takshshila" onerror="this.style.display='none'">
       <h1>Admin Panel</h1>
       <p>Content Management System</p>
     </div>
     <div class="err-msg" id="err-msg"><i class="fas fa-exclamation-circle"></i> Invalid username or password.</div>
-    <div class="f-group"><label>Username</label><input type="text" id="un" placeholder="Enter username" value="admin"></div>
-    <div class="f-group"><label>Password</label><input type="password" id="pw" placeholder="Enter password" value="takshila@2024"></div>
+    <div class="f-group"><label>Username</label><input type="text" id="un" placeholder="Enter username"></div>
+    <div class="f-group"><label>Password</label><input type="password" id="pw" placeholder="Enter password"></div>
     <button class="login-btn" onclick="doLogin()"><i class="fas fa-sign-in-alt"></i> Sign In</button>
-    <p style="text-align:center;margin-top:14px;font-size:12px;color:var(--gray);">Default: admin / takshila@2024</p>
   </div>
 </div>
 
@@ -186,7 +187,7 @@ input:checked+.sl:before{transform:translateX(18px);}
 <div id="dashboard">
   <div class="sidebar">
     <div class="sb-head">
-      <img src="FINALLOGO.png" alt="Takshila" onerror="this.style.display='none'">
+      <img src="logo-stacked-dark.png" alt="Takshshila" onerror="this.style.display='none'">
       <p>CMS v1.0</p>
     </div>
     <div class="sb-nav">
@@ -281,7 +282,7 @@ input:checked+.sl:before{transform:translateX(18px);}
         </div>
         <div class="card">
           <div class="card-title"><i class="fas fa-align-left"></i> About Content</div>
-          <div class="fg"><label>Section Tag</label><input id="about-tag" placeholder="About Takshila Jagadhri"></div>
+          <div class="fg"><label>Section Tag</label><input id="about-tag" placeholder="About Takshshila Jagadhri"></div>
           <div class="g2">
             <div class="fg"><label>Title</label><input id="about-title" placeholder="A Legacy of"></div>
             <div class="fg"><label>Title Highlight (red)</label><input id="about-highlight" placeholder="Excellence"></div>
@@ -438,29 +439,29 @@ input:checked+.sl:before{transform:translateX(18px);}
 const KEY = 'takshila_cms';
 
 const DEFAULTS = {
-  credentials:{ username:'admin', password:'takshila@2024' },
+  credentials:{ username:'', password:'' } /* no default login: set in the database */,
   hero:{
     badge:"Yamuna Nagar's #1 IIT JEE & NEET Institute",
     t1:'Engineering Your', th:'Dream IIT/NEET', t2:'Success Since 1998',
-    desc:"Takshila Institute Jagadhri provides world-class coaching by IITians & Gold Medalist Doctors. Small batches, personalised mentoring, and a legacy of 27+ years.",
+    desc:"Takshshila Jagadhri provides world-class coaching by IITians & Gold Medalist Doctors. Small batches, personalised mentoring, and a legacy of 27+ years.",
     mediaType:'image',
     mediaUrl:'https://images.unsplash.com/photo-1571260899304-425eee4c7efc?w=1400&q=80',
     cta:'Enroll Now — Free Counselling',
-    stats:[{v:'25,000+',l:'Selections'},{v:'27+',l:'Years'},{v:'200+',l:'Faculty'},{v:'4.8★',l:'Rating'}]
+    stats:[{v:'25,000+',l:'Selections'},{v:'27+',l:'Years'},{v:'200+',l:'Faculty'},{v:'4.9★',l:'Google Rating'}]
   },
   about:{
-    tag:'About Takshila Jagadhri',
+    tag:'About Takshshila Jagadhri',
     title:'A Legacy of', highlight:'Excellence', suffix:'in IIT JEE & NEET Coaching',
-    p1:"Established in 1998, Takshila Institute has been Yamuna Nagar's most trusted name for IIT JEE and NEET preparation for over 27 years. Our Jagadhri centre brings the same standard of teaching excellence that has produced 25,000+ selections across India.",
+    p1:"Established in 1998, Takshshila Jagadhri has been Yamuna Nagar's most trusted name for IIT JEE and NEET preparation for over 27 years. Our Jagadhri centre brings the same standard of teaching excellence that has produced 25,000+ selections across India.",
     p2:'With a faculty of IITians and Gold Medalist Doctors, small batch sizes of 25–30 students, and a curriculum built on deep conceptual clarity, we ensure every student gets the attention and tools needed to crack India\'s toughest exams.',
     mediaType:'image',
     mediaUrl:'https://images.unsplash.com/photo-1562774053-701939374585?w=700&q=80',
     features:['IITian & Doctor Faculty','Batch Size: 25–30 Students','Weekly Tests & Analysis','CCTV Monitored Campus','Daily Doubt Sessions','Parent–Teacher Meetings','Digital Library Access','Motivational Counselling']
   },
   courses:[
-    {id:1,tag:'ENGINEERING',tagColor:'#CC2222',title:'IIT JEE Main + Advanced',desc:'Complete preparation for JEE Main & Advanced with Physics, Chemistry and Mathematics by IITian faculty.',features:['1-year & 2-year programs','IITian faculty with 10+ years experience','Weekly full-length mock tests','NCERT + advanced problem sets','All-India Rank assessment','Personal academic counselling'],duration:'1–2 Years',headerBg:'linear-gradient(135deg,#fff5f5,#fff)'},
-    {id:2,tag:'MEDICAL',tagColor:'#10B981',title:'NEET (UG) Coaching',desc:'Rigorous NEET preparation with Biology, Physics & Chemistry by Gold Medalist Doctors and subject experts.',features:['Gold Medalist Doctor faculty','Chapter-wise test series','NCERT-focused curriculum','Regular doubt-clearing sessions','Biology diagrams & practice sets','NEET previous year analysis'],duration:'1–2 Years',headerBg:'linear-gradient(135deg,#f0fff9,#fff)'},
-    {id:3,tag:'FOUNDATION',tagColor:'#8B5CF6',title:'Foundation Course (VIII–X)',desc:'Early-stage preparation for students from Class 8 onwards, building strong fundamentals for future competitive exams.',features:['Science & Maths mastery','Olympiad preparation','NTSE / KVPY foundations','Board exam excellence','Logical reasoning training','Aptitude skill building'],duration:'1 Year / 2 Year',headerBg:'linear-gradient(135deg,#f5f3ff,#fff)'}
+    {id:1,tag:'ENGINEERING',tagColor:'#C8102E',title:'IIT JEE Main + Advanced',desc:'Complete preparation for JEE Main & Advanced with Physics, Chemistry and Mathematics by IITian faculty.',features:['1-year & 2-year programs','IITian faculty with 10+ years experience','Weekly full-length mock tests','NCERT + advanced problem sets','All-India Rank assessment','Personal academic counselling'],duration:'1–2 Years',headerBg:'linear-gradient(135deg,#FCF1F3,#fff)'},
+    {id:2,tag:'MEDICAL',tagColor:'#0F2A5C',title:'NEET (UG) Coaching',desc:'Rigorous NEET preparation with Biology, Physics & Chemistry by Gold Medalist Doctors and subject experts.',features:['Gold Medalist Doctor faculty','Chapter-wise test series','NCERT-focused curriculum','Regular doubt-clearing sessions','Biology diagrams & practice sets','NEET previous year analysis'],duration:'1–2 Years',headerBg:'linear-gradient(135deg,#EEF1F7,#fff)'},
+    {id:3,tag:'FOUNDATION',tagColor:'#8E0B20',title:'Foundation Course (VIII–X)',desc:'Early-stage preparation for students from Class 8 onwards, building strong fundamentals for future competitive exams.',features:['Science & Maths mastery','Olympiad preparation','NTSE / KVPY foundations','Board exam excellence','Logical reasoning training','Aptitude skill building'],duration:'1 Year / 2 Year',headerBg:'linear-gradient(135deg,#FEF4E8,#fff)'}
   ],
   results:{
     '2024':[{id:1,name:'Aryan Sharma',exam:'JEE MAIN',score:'99.88%ile',detail:'JEE Main 2024'},{id:2,name:'Priya Gupta',exam:'JEE MAIN',score:'99.69%ile',detail:'JEE Main 2024'},{id:3,name:'Rahul Verma',exam:'NEET UG',score:'AIR 6',detail:'NEET UG 2024'},{id:4,name:'Sneha Kapoor',exam:'NEET UG',score:'AIR 25',detail:'NEET UG 2024'}],
@@ -482,8 +483,8 @@ const DEFAULTS = {
   ],
   testimonials:{
     items:[
-      {id:1,stars:5,text:'"The faculty at Takshila Jagadhri is exceptional. They helped me not just with academics but also with career guidance. I cleared JEE Main with 99.2 percentile after joining here. The small batch size means sir gives personal attention to every student."',name:'Aarav Mehta',detail:'JEE Main 2024 · 99.2%ile',avatar:'A'},
-      {id:2,stars:5,text:'"I was a dropper and completely lost hope. Takshila\'s counselling sessions and structured crash course brought me back on track. I cleared NEET with a great rank!"',name:'Neha Yadav',detail:'NEET UG 2024 · AIR 112',avatar:'N'},
+      {id:1,stars:5,text:'"The faculty at Takshshila Jagadhri is exceptional. They helped me not just with academics but also with career guidance. I cleared JEE Main with 99.2 percentile after joining here. The small batch size means sir gives personal attention to every student."',name:'Aarav Mehta',detail:'JEE Main 2024 · 99.2%ile',avatar:'A'},
+      {id:2,stars:5,text:'"I was a dropper and completely lost hope. Takshshila\'s counselling sessions and structured crash course brought me back on track. I cleared NEET with a great rank!"',name:'Neha Yadav',detail:'NEET UG 2024 · AIR 112',avatar:'N'},
       {id:3,stars:5,text:'"Best coaching in Jagadhri without a doubt. My son secured IIT Roorkee in his first attempt!"',name:'Vinod Kumar (Parent)',detail:'IIT Roorkee · JEE Advanced 2024',avatar:'V'}
     ],
     youtubeUrl:'',youtubeEnabled:false
@@ -546,7 +547,7 @@ async function doLogin(){
   if(btn){ btn.disabled=false; btn.textContent='Login'; }
   const un = document.getElementById('un').value.trim();
   const pw = document.getElementById('pw').value;
-  if(un === D.credentials.username && pw === D.credentials.password){
+  if(un && pw && un === D.credentials.username && pw === D.credentials.password){
     document.getElementById('login-page').style.display='none';
     document.getElementById('dashboard').style.display='block';
     initPanel('hero');
@@ -663,7 +664,7 @@ function renderCourses(){
     <div class="card" style="margin-bottom:14px;">
       <div class="flex-between">
         <div>
-          <span style="font-size:12px;font-weight:700;color:${c.tagColor||'#CC2222'};text-transform:uppercase;background:${c.tagColor||'#CC2222'}22;padding:2px 10px;border-radius:20px;">${esc(c.tag)}</span>
+          <span style="font-size:12px;font-weight:700;color:${c.tagColor||'#C8102E'};text-transform:uppercase;background:${c.tagColor||'#C8102E'}22;padding:2px 10px;border-radius:20px;">${esc(c.tag)}</span>
           <div style="font-size:16px;font-weight:800;margin-top:6px;">${esc(c.title)}</div>
           <div style="font-size:13px;color:var(--gray);margin-top:2px;">Duration: ${esc(c.duration)}</div>
         </div>
@@ -675,13 +676,13 @@ function renderCourses(){
     </div>`).join('') || '<div class="empty-state"><i class="fas fa-book-open"></i><p>No courses yet.</p></div>';
 }
 function openCourseModal(id){
-  const c = id ? D.courses.find(x=>x.id===id) : {id:Date.now(),tag:'',tagColor:'#CC2222',title:'',desc:'',features:[''],duration:'',headerBg:'linear-gradient(135deg,#fff5f5,#fff)'};
+  const c = id ? D.courses.find(x=>x.id===id) : {id:Date.now(),tag:'',tagColor:'#C8102E',title:'',desc:'',features:[''],duration:'',headerBg:'linear-gradient(135deg,#FCF1F3,#fff)'};
   const isNew = !id;
   document.getElementById('modal-title').textContent = isNew ? 'Add Course' : 'Edit Course';
   document.getElementById('modal-body').innerHTML = `
     <div class="g2">
       <div class="fg"><label>Tag</label><input id="c-tag" value="${esc(c.tag)}"></div>
-      <div class="fg"><label>Tag Color</label><input type="color" id="c-color" value="${c.tagColor||'#CC2222'}" style="height:40px;width:100%;border-radius:7px;border:1.5px solid var(--border);cursor:pointer;"></div>
+      <div class="fg"><label>Tag Color</label><input type="color" id="c-color" value="${c.tagColor||'#C8102E'}" style="height:40px;width:100%;border-radius:7px;border:1.5px solid var(--border);cursor:pointer;"></div>
     </div>
     <div class="fg"><label>Title</label><input id="c-title" value="${esc(c.title)}"></div>
     <div class="fg"><label>Description</label><textarea id="c-desc">${esc(c.desc)}</textarea></div>
@@ -698,7 +699,7 @@ function saveCourse(id, isNew){
     title:document.getElementById('c-title').value, desc:document.getElementById('c-desc').value,
     duration:document.getElementById('c-dur').value,
     features:document.getElementById('c-feats').value.split('\n').filter(Boolean),
-    headerBg:'linear-gradient(135deg,#fff5f5,#fff)'
+    headerBg:'linear-gradient(135deg,#FCF1F3,#fff)'
   };
   if(isNew) D.courses.push(obj);
   else { const i = D.courses.findIndex(x=>x.id===id); if(i>=0) D.courses[i]=obj; }
