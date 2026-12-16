@@ -3,36 +3,40 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Privacy Policy | Takshila Institute Jagadhri</title>
-<meta name="description" content="Privacy Policy of Takshila Institute Jagadhri — how we collect, use, store and protect the personal information of students, parents and website visitors.">
+<title>Privacy Policy | Takshshila Jagadhri</title>
+<meta name="description" content="Privacy Policy of Takshshila Jagadhri — how we collect, use, store and protect the personal information of students, parents and website visitors.">
 <meta name="robots" content="index, follow">
+<link rel="icon" type="image/png" href="favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 <style>
 :root {
-  --navy: #1B3DA0;
-  --navy-dark: #0A1A5C;
-  --navy-mid: #162E84;
-  --orange: #CC2222;
-  --orange-light: #E04040;
-  --gold: #FFD700;
+  --navy: #0F2A5C;
+  --navy-dark: #0F2A5C;
+  --navy-mid: #0F2A5C;
+  --red: #C8102E;
+  --orange: #C8102E;
+  --orange-light: #8E0B20;
+  --saffron: #F7931E;
+  --saffron-light: #FFA947;
+  --gold: #D4A237;
   --white: #FFFFFF;
-  --light-bg: #F4F7FC;
+  --light-bg: #F5F2EB;
   --gray: #6B7280;
-  --border: #E5EAF2;
-  --text: #1A2340;
+  --border: #E8E3D8;
+  --text: #0F2A5C;
   --success: #10B981;
 }
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 100px; }
-body { font-family: 'Poppins', sans-serif; color: var(--text); overflow-x: hidden; background: #fff; }
+body { font-family: 'Inter', sans-serif; color: var(--text); overflow-x: hidden; background: #fff; }
 
 /* ===== UTILITY ===== */
 .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
 .btn-primary { display: inline-flex; align-items: center; gap: 8px; background: var(--orange); color: #fff; padding: 14px 30px; border-radius: 8px; font-weight: 600; font-size: 15px; text-decoration: none; transition: all 0.3s; border: none; cursor: pointer; }
-.btn-primary:hover { background: var(--orange-light); transform: translateY(-2px); box-shadow: 0 8px 25px rgba(204,34,34,0.35); }
+.btn-primary:hover { background: var(--orange-light); transform: translateY(-2px); box-shadow: 0 8px 25px rgba(200,16,46,0.35); }
 .btn-secondary { display: inline-flex; align-items: center; gap: 8px; background: transparent; color: var(--navy); padding: 13px 28px; border-radius: 8px; font-weight: 600; font-size: 15px; text-decoration: none; border: 2px solid var(--navy); transition: all 0.3s; cursor: pointer; }
 .btn-secondary:hover { background: var(--navy); color: #fff; }
 
@@ -49,17 +53,20 @@ body { font-family: 'Poppins', sans-serif; color: var(--text); overflow-x: hidde
 
 /* ===== NAVBAR ===== */
 #navbar { background: #fff; position: sticky; top: 0; z-index: 1000; box-shadow: 0 2px 20px rgba(0,0,0,0.08); transition: all 0.3s; }
-#navbar .container { display: flex; align-items: center; justify-content: space-between; padding: 12px 20px; }
-.logo img { height: 60px; object-fit: contain; }
+#navbar .container { display: flex; align-items: center; justify-content: space-between; padding: 8px 20px; }
+.logo { flex-shrink: 0; }
+.logo img { width: 240px; height: auto; display: block; }
 .nav-links { display: flex; list-style: none; gap: 4px; align-items: center; }
 .nav-links > li { position: relative; }
 .nav-links a { color: var(--navy); font-weight: 500; font-size: 14.5px; padding: 8px 14px; border-radius: 6px; text-decoration: none; display: block; transition: all 0.25s; }
-.nav-links a:hover, .nav-links a.active { color: var(--orange); background: rgba(204,34,34,0.07); }
+.nav-links a:hover, .nav-links a.active { color: var(--orange); background: rgba(200,16,46,0.07); }
 .nav-links .has-dropdown > a::after { content: '\f078'; font-family: 'Font Awesome 6 Free'; font-weight: 900; font-size: 10px; margin-left: 5px; }
 .dropdown { display: none; position: absolute; top: calc(100% + 8px); left: 0; background: #fff; min-width: 210px; border-radius: 10px; box-shadow: 0 10px 40px rgba(0,0,0,0.12); padding: 8px 0; z-index: 100; }
 .has-dropdown:hover .dropdown { display: block; }
+/* invisible bridge over the gap so the menu stays open while the mouse moves down */
+.dropdown::before { content: ''; position: absolute; left: 0; right: 0; bottom: 100%; height: 12px; }
 .dropdown a { font-size: 14px; padding: 10px 20px; color: var(--text); border-radius: 0; }
-.dropdown a:hover { color: var(--orange); background: rgba(204,34,34,0.05); padding-left: 26px; }
+.dropdown a:hover { color: var(--orange); background: rgba(200,16,46,0.05); padding-left: 26px; }
 .nav-cta { background: var(--orange); color: #fff !important; padding: 10px 22px !important; border-radius: 8px !important; font-weight: 600 !important; }
 .nav-cta:hover { background: var(--orange-light) !important; color: #fff !important; }
 .nav-toggle { display: none; background: none; border: none; cursor: pointer; padding: 4px; }
@@ -68,10 +75,10 @@ body { font-family: 'Poppins', sans-serif; color: var(--text); overflow-x: hidde
 /* ===== PAGE HERO ===== */
 #page-hero { background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy-mid) 55%, var(--navy) 100%); position: relative; overflow: hidden; padding: 72px 0 64px; border-bottom: 3px solid var(--orange); }
 #page-hero::before { content: ''; position: absolute; inset: 0; background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E"); }
-.page-hero-glow { position: absolute; width: 560px; height: 560px; border-radius: 50%; background: radial-gradient(circle, rgba(204,34,34,0.22) 0%, transparent 70%); top: -240px; right: -140px; pointer-events: none; }
-.page-hero-glow2 { position: absolute; width: 380px; height: 380px; border-radius: 50%; background: radial-gradient(circle, rgba(255,215,0,0.07) 0%, transparent 70%); bottom: -200px; left: -100px; pointer-events: none; }
+.page-hero-glow { position: absolute; width: 560px; height: 560px; border-radius: 50%; background: radial-gradient(circle, rgba(200,16,46,0.22) 0%, transparent 70%); top: -240px; right: -140px; pointer-events: none; }
+.page-hero-glow2 { position: absolute; width: 380px; height: 380px; border-radius: 50%; background: radial-gradient(circle, rgba(212,162,55,0.07) 0%, transparent 70%); bottom: -200px; left: -100px; pointer-events: none; }
 .page-hero-inner { position: relative; z-index: 1; }
-.page-badge { display: inline-flex; align-items: center; gap: 8px; background: rgba(204,34,34,0.15); border: 1px solid rgba(204,34,34,0.4); color: #FF7B7B; font-size: 12.5px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; padding: 7px 18px; border-radius: 30px; margin-bottom: 20px; }
+.page-badge { display: inline-flex; align-items: center; gap: 8px; background: rgba(200,16,46,0.15); border: 1px solid rgba(200,16,46,0.4); color: #FF7B7B; font-size: 12.5px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; padding: 7px 18px; border-radius: 30px; margin-bottom: 20px; }
 .page-title { font-size: clamp(30px, 4.5vw, 50px); font-weight: 900; color: #fff; line-height: 1.15; margin-bottom: 16px; }
 .page-title span { color: var(--orange-light); }
 .page-desc { color: rgba(255,255,255,0.7); font-size: 16px; line-height: 1.8; max-width: 640px; }
@@ -89,7 +96,7 @@ body { font-family: 'Poppins', sans-serif; color: var(--text); overflow-x: hidde
 .policy-layout { display: grid; grid-template-columns: 280px 1fr; gap: 40px; align-items: start; }
 
 /* TOC */
-.toc { position: sticky; top: 100px; background: #fff; border: 1px solid var(--border); border-radius: 16px; padding: 24px 20px; box-shadow: 0 4px 24px rgba(27,61,160,0.06); }
+.toc { position: sticky; top: 100px; background: #fff; border: 1px solid var(--border); border-radius: 16px; padding: 24px 20px; box-shadow: 0 4px 24px rgba(15,42,92,0.06); }
 .toc h4 { font-size: 13px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--navy); margin-bottom: 16px; padding-bottom: 12px; border-bottom: 1px solid var(--border); display: flex; align-items: center; gap: 8px; }
 .toc h4 i { color: var(--orange); font-size: 12px; }
 .toc ol { list-style: none; counter-reset: toc; max-height: calc(100vh - 240px); overflow-y: auto; }
@@ -98,77 +105,77 @@ body { font-family: 'Poppins', sans-serif; color: var(--text); overflow-x: hidde
 .toc li { counter-increment: toc; }
 .toc a { display: flex; gap: 10px; align-items: baseline; font-size: 13.5px; line-height: 1.5; color: var(--gray); text-decoration: none; padding: 8px 10px; border-radius: 8px; border-left: 2px solid transparent; transition: all 0.25s; }
 .toc a::before { content: counter(toc); font-size: 11px; font-weight: 700; color: var(--border); flex-shrink: 0; min-width: 14px; }
-.toc a:hover { color: var(--navy); background: rgba(27,61,160,0.04); }
-.toc a.active { color: var(--orange); background: rgba(204,34,34,0.06); border-left-color: var(--orange); font-weight: 600; }
+.toc a:hover { color: var(--navy); background: rgba(15,42,92,0.04); }
+.toc a.active { color: var(--orange); background: rgba(200,16,46,0.06); border-left-color: var(--orange); font-weight: 600; }
 .toc a.active::before { color: var(--orange); }
 
 /* Content card */
-.policy-content { background: #fff; border: 1px solid var(--border); border-radius: 20px; padding: 48px 52px; box-shadow: 0 4px 30px rgba(27,61,160,0.06); }
-.policy-intro { font-size: 16.5px; line-height: 1.85; color: var(--text); padding: 24px 26px; background: linear-gradient(135deg, rgba(27,61,160,0.05), rgba(204,34,34,0.03)); border-left: 4px solid var(--navy); border-radius: 0 12px 12px 0; margin-bottom: 44px; }
+.policy-content { background: #fff; border: 1px solid var(--border); border-radius: 20px; padding: 48px 52px; box-shadow: 0 4px 30px rgba(15,42,92,0.06); }
+.policy-intro { font-size: 16.5px; line-height: 1.85; color: var(--text); padding: 24px 26px; background: linear-gradient(135deg, rgba(15,42,92,0.05), rgba(200,16,46,0.03)); border-left: 4px solid var(--navy); border-radius: 0 12px 12px 0; margin-bottom: 44px; }
 .policy-section { scroll-margin-top: 100px; padding-bottom: 40px; margin-bottom: 40px; border-bottom: 1px solid var(--border); }
 .policy-section:last-of-type { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
 .policy-section h2 { display: flex; align-items: center; gap: 14px; font-size: clamp(20px, 2.4vw, 25px); font-weight: 800; color: var(--navy); line-height: 1.3; margin-bottom: 20px; }
-.sec-num { flex-shrink: 0; width: 40px; height: 40px; border-radius: 11px; background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 100%); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 15px; font-weight: 800; box-shadow: 0 4px 14px rgba(27,61,160,0.28); }
+.sec-num { flex-shrink: 0; width: 40px; height: 40px; border-radius: 11px; background: linear-gradient(135deg, var(--navy) 0%, var(--navy-mid) 100%); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 15px; font-weight: 800; box-shadow: 0 4px 14px rgba(15,42,92,0.28); }
 .policy-section h3 { font-size: 16px; font-weight: 700; color: var(--navy); margin: 26px 0 12px; }
-.policy-section p { font-size: 15.3px; line-height: 1.85; color: #414A66; margin-bottom: 14px; }
+.policy-section p { font-size: 15.3px; line-height: 1.85; color: #3F4A63; margin-bottom: 14px; }
 .policy-section p:last-child { margin-bottom: 0; }
-.policy-section a { color: var(--orange); text-decoration: none; font-weight: 500; border-bottom: 1px solid rgba(204,34,34,0.3); transition: 0.25s; }
+.policy-section a { color: var(--orange); text-decoration: none; font-weight: 500; border-bottom: 1px solid rgba(200,16,46,0.3); transition: 0.25s; }
 .policy-section a:hover { border-bottom-color: var(--orange); }
 .policy-section strong { color: var(--text); font-weight: 600; }
 .policy-list { list-style: none; margin: 16px 0; }
-.policy-list li { position: relative; padding-left: 30px; font-size: 15.3px; line-height: 1.8; color: #414A66; margin-bottom: 12px; }
-.policy-list li::before { content: '\f00c'; font-family: 'Font Awesome 6 Free'; font-weight: 900; position: absolute; left: 0; top: 3px; font-size: 11px; color: var(--orange); background: rgba(204,34,34,0.09); width: 20px; height: 20px; border-radius: 50%; display: flex; align-items: center; justify-content: center; }
-.policy-list.dash li::before { content: '\f105'; background: rgba(27,61,160,0.08); color: var(--navy); }
+.policy-list li { position: relative; padding-left: 30px; font-size: 15.3px; line-height: 1.8; color: #3F4A63; margin-bottom: 12px; }
+.policy-list li::before { content: '\f00c'; font-family: 'Font Awesome 6 Free'; font-weight: 900; position: absolute; left: 0; top: 3px; font-size: 11px; color: var(--orange); background: rgba(200,16,46,0.09); width: 20px; height: 20px; border-radius: 50%; display: flex; align-items: center; justify-content: center; }
+.policy-list.dash li::before { content: '\f105'; background: rgba(15,42,92,0.08); color: var(--navy); }
 
 /* Data table */
 .table-wrap { overflow-x: auto; margin: 22px 0; border: 1px solid var(--border); border-radius: 12px; }
 table.data-table { width: 100%; border-collapse: collapse; min-width: 560px; }
 table.data-table th { background: var(--navy-dark); color: #fff; font-size: 12.5px; font-weight: 600; letter-spacing: 0.6px; text-transform: uppercase; text-align: left; padding: 14px 18px; }
-table.data-table td { padding: 14px 18px; font-size: 14.4px; line-height: 1.7; color: #414A66; border-top: 1px solid var(--border); vertical-align: top; }
-table.data-table tbody tr:nth-child(even) { background: #FAFBFE; }
+table.data-table td { padding: 14px 18px; font-size: 14.4px; line-height: 1.7; color: #3F4A63; border-top: 1px solid var(--border); vertical-align: top; }
+table.data-table tbody tr:nth-child(even) { background: #FBFAF6; }
 table.data-table td:first-child { font-weight: 600; color: var(--navy); white-space: nowrap; }
 
 /* Callouts */
 .callout { display: flex; gap: 16px; padding: 20px 22px; border-radius: 14px; margin: 22px 0; border: 1px solid; }
 .callout i { font-size: 18px; flex-shrink: 0; margin-top: 2px; }
 .callout p { margin: 0 !important; font-size: 14.6px !important; }
-.callout.info { background: rgba(27,61,160,0.05); border-color: rgba(27,61,160,0.18); }
+.callout.info { background: rgba(15,42,92,0.05); border-color: rgba(15,42,92,0.18); }
 .callout.info i { color: var(--navy); }
-.callout.warn { background: rgba(204,34,34,0.05); border-color: rgba(204,34,34,0.2); }
+.callout.warn { background: rgba(200,16,46,0.05); border-color: rgba(200,16,46,0.2); }
 .callout.warn i { color: var(--orange); }
 .callout.good { background: rgba(16,185,129,0.06); border-color: rgba(16,185,129,0.24); }
 .callout.good i { color: var(--success); }
 
 /* Rights grid */
 .rights-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; margin: 22px 0; }
-.right-card { background: #FAFBFE; border: 1px solid var(--border); border-radius: 14px; padding: 20px; transition: all 0.3s; }
-.right-card:hover { border-color: rgba(204,34,34,0.35); transform: translateY(-3px); box-shadow: 0 10px 26px rgba(27,61,160,0.08); }
-.right-card i { width: 38px; height: 38px; border-radius: 10px; background: rgba(204,34,34,0.1); color: var(--orange); display: flex; align-items: center; justify-content: center; font-size: 15px; margin-bottom: 13px; }
+.right-card { background: #FBFAF6; border: 1px solid var(--border); border-radius: 14px; padding: 20px; transition: all 0.3s; }
+.right-card:hover { border-color: rgba(200,16,46,0.35); transform: translateY(-3px); box-shadow: 0 10px 26px rgba(15,42,92,0.08); }
+.right-card i { width: 38px; height: 38px; border-radius: 10px; background: rgba(200,16,46,0.1); color: var(--orange); display: flex; align-items: center; justify-content: center; font-size: 15px; margin-bottom: 13px; }
 .right-card strong { display: block; font-size: 14.8px; font-weight: 700; color: var(--navy); margin-bottom: 6px; }
 .right-card span { font-size: 13.6px; line-height: 1.7; color: var(--gray); }
 
 /* Grievance card */
 .grievance-card { background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy-mid) 100%); border-radius: 18px; padding: 34px; margin-top: 24px; position: relative; overflow: hidden; }
-.grievance-card::after { content: ''; position: absolute; width: 300px; height: 300px; border-radius: 50%; background: radial-gradient(circle, rgba(204,34,34,0.22) 0%, transparent 70%); top: -160px; right: -80px; }
+.grievance-card::after { content: ''; position: absolute; width: 300px; height: 300px; border-radius: 50%; background: radial-gradient(circle, rgba(200,16,46,0.22) 0%, transparent 70%); top: -160px; right: -80px; }
 .grievance-card h3 { color: #fff !important; font-size: 18px; margin: 0 0 6px !important; position: relative; z-index: 1; }
 .grievance-card > p { color: rgba(255,255,255,0.6) !important; font-size: 14px !important; position: relative; z-index: 1; }
 .grievance-rows { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin-top: 22px; position: relative; z-index: 1; }
 .grievance-row { display: flex; align-items: center; gap: 14px; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.1); border-radius: 12px; padding: 14px 16px; text-decoration: none; transition: all 0.3s; }
 .grievance-row:hover { background: rgba(255,255,255,0.11); transform: translateY(-2px); }
-.grievance-row i { width: 40px; height: 40px; border-radius: 10px; background: rgba(204,34,34,0.2); color: #FF8080; display: flex; align-items: center; justify-content: center; font-size: 15px; flex-shrink: 0; }
+.grievance-row i { width: 40px; height: 40px; border-radius: 10px; background: rgba(200,16,46,0.2); color: #FF8080; display: flex; align-items: center; justify-content: center; font-size: 15px; flex-shrink: 0; }
 .grievance-row div { min-width: 0; }
 .grievance-row small { display: block; color: rgba(255,255,255,0.5); font-size: 11.5px; letter-spacing: 0.6px; text-transform: uppercase; margin-bottom: 3px; }
 .grievance-row b { color: #fff; font-size: 14.2px; font-weight: 600; word-break: break-word; }
 
 /* Back to top */
-.to-top { position: fixed; bottom: 100px; right: 30px; width: 46px; height: 46px; border-radius: 12px; background: var(--navy); color: #fff; border: none; display: flex; align-items: center; justify-content: center; font-size: 15px; cursor: pointer; opacity: 0; visibility: hidden; transform: translateY(12px); transition: all 0.3s; z-index: 998; box-shadow: 0 8px 24px rgba(10,26,92,0.3); }
+.to-top { position: fixed; bottom: 100px; right: 30px; width: 46px; height: 46px; border-radius: 12px; background: var(--navy); color: #fff; border: none; display: flex; align-items: center; justify-content: center; font-size: 15px; cursor: pointer; opacity: 0; visibility: hidden; transform: translateY(12px); transition: all 0.3s; z-index: 998; box-shadow: 0 8px 24px rgba(15,42,92,0.3); }
 .to-top.show { opacity: 1; visibility: visible; transform: translateY(0); }
 .to-top:hover { background: var(--orange); }
 
 /* ===== FOOTER ===== */
 #footer { background: var(--navy-dark); padding-top: 70px; }
 .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 40px; padding-bottom: 50px; }
-.footer-brand img { height: 50px; margin-bottom: 18px; }
+.footer-brand img { width: 190px; height: auto; display: block; margin-bottom: 18px; }
 .footer-brand p { color: rgba(255,255,255,0.55); font-size: 14px; line-height: 1.75; max-width: 280px; margin-bottom: 22px; }
 .footer-social { display: flex; gap: 10px; }
 .footer-social a { width: 36px; height: 36px; border-radius: 8px; background: rgba(255,255,255,0.06); display: flex; align-items: center; justify-content: center; color: rgba(255,255,255,0.6); font-size: 14px; text-decoration: none; transition: all 0.3s; }
@@ -230,6 +237,22 @@ table.data-table td:first-child { font-weight: 600; color: var(--navy); white-sp
   .meta-chip { font-size: 12px; padding: 9px 13px; }
   .callout { flex-direction: column; gap: 10px; padding: 17px; }
 }
+
+/* ===== BRAND KIT v1.0: saffron for buttons and for accents on navy ===== */
+.btn-primary, .nav-cta, .form-submit { background: var(--saffron); color: var(--navy) !important; font-weight: 700 !important; }
+.btn-primary:hover, .nav-cta:hover, .form-submit:hover { background: var(--saffron-light) !important; color: var(--navy) !important; box-shadow: 0 8px 25px rgba(247,147,30,0.35); }
+.topbar-item i, .footer-col ul li a i, .footer-col ul li a:hover, .footer-bottom-links a:hover, .footer-bottom-links a.active { color: var(--saffron); }
+.footer-col h4::after { background: var(--saffron); }
+.page-badge { background: rgba(247,147,30,0.14); border-color: rgba(247,147,30,0.5); color: var(--saffron); }
+.page-title span, .breadcrumb a:hover, .grievance-row i { color: var(--saffron); }
+.grievance-row i { background: rgba(247,147,30,0.15); }
+@media (max-width: 1024px) {
+  .nav-toggle { display: block; z-index: 1001; }
+  .nav-links { display: none; position: fixed; inset: 0; background: #fff; flex-direction: column; align-items: center; justify-content: center; gap: 6px; z-index: 999; overflow-y: auto; }
+  .nav-links.open { display: flex; }
+  .nav-links a { font-size: 18px; }
+}
+#policy .container > *, #policy .container > * > * { min-width: 0; }
 </style>
 </head>
 <body>
@@ -240,14 +263,10 @@ table.data-table td:first-child { font-weight: 600; color: var(--navy); white-sp
     <div class="topbar-left">
       <a href="tel:+918901484127" class="topbar-item"><i class="fas fa-phone"></i> +91 89014 84127</a>
       <a href="mailto:munish.goyal@takshilajagadhri.com" class="topbar-item"><i class="fas fa-envelope"></i> munish.goyal@takshilajagadhri.com</a>
-      <span class="topbar-item"><i class="fas fa-map-marker-alt"></i> 2203, Shri Nagar Colony, Jagadhri</span>
+      <span class="topbar-item"><i class="fas fa-map-marker-alt"></i> C4, 2203, Sri Nagar Colony, Civil Lines, Jagadhri</span>
     </div>
     <div class="topbar-right">
       <a href="https://apps.takshilajagadhri.com" target="_blank" rel="noopener" class="topbar-item" style="background:rgba(255,255,255,0.1);padding:5px 14px;border-radius:20px;font-weight:600;color:#fff;font-size:12px;border:1px solid rgba(255,255,255,0.2);transition:all 0.3s;" onmouseover="this.style.background='rgba(255,255,255,0.2)'" onmouseout="this.style.background='rgba(255,255,255,0.1)'"><i class="fas fa-sign-in-alt"></i> Student Login</a>
-      <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
-      <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
-      <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
-      <a href="#" class="social-icon"><i class="fab fa-telegram"></i></a>
     </div>
   </div>
 </div>
@@ -255,7 +274,7 @@ table.data-table td:first-child { font-weight: 600; color: var(--navy); white-sp
 <!-- NAVBAR -->
 <nav id="navbar">
   <div class="container">
-    <a href="index.html" class="logo"><img src="FINALLOGO.png" alt="Takshila Institute Jagadhri"></a>
+    <a href="index.html" class="logo"><img src="logo-horizontal.png" alt="Takshshila Jagadhri"></a>
     <ul class="nav-links" id="navLinks">
       <li><a href="index.html">Home</a></li>
       <li><a href="index.html#about">About Us</a></li>
@@ -272,7 +291,7 @@ table.data-table td:first-child { font-weight: 600; color: var(--navy); white-sp
       <li><a href="index.html#faculty">Faculty</a></li>
       <li><a href="index.html#gallery">Gallery</a></li>
       <li><a href="index.html#contact">Contact</a></li>
-      <li><a href="index.html#contact" class="nav-cta">Enroll Now</a></li>
+      <li><a href="index.html#enquire" class="nav-cta">Enroll Now</a></li>
     </ul>
     <button class="nav-toggle" id="navToggle" aria-label="Menu">
       <span></span><span></span><span></span>
@@ -288,7 +307,7 @@ table.data-table td:first-child { font-weight: 600; color: var(--navy); white-sp
     <div class="page-hero-inner">
       <div class="page-badge"><i class="fas fa-shield-halved"></i> Your Privacy Matters</div>
       <h1 class="page-title">Privacy <span>Policy</span></h1>
-      <p class="page-desc">Takshila Institute Jagadhri is trusted with the personal details of students and parents every day. This policy explains — in plain language — what we collect, why we collect it, who can see it, and the control you have over it.</p>
+      <p class="page-desc">Takshshila Jagadhri is trusted with the personal details of students and parents every day. This policy explains — in plain language — what we collect, why we collect it, who can see it, and the control you have over it.</p>
       <div class="page-meta">
         <div class="meta-chip"><i class="fas fa-calendar-check"></i> Last updated: 22 July 2026</div>
         <div class="meta-chip"><i class="fas fa-gavel"></i> Aligned with India's DPDP Act, 2023</div>
@@ -333,14 +352,14 @@ table.data-table td:first-child { font-weight: 600; color: var(--navy); white-sp
       <article class="policy-content">
 
         <p class="policy-intro">
-          At <strong>Takshila Institute Jagadhri</strong>, families share their most personal details with us — a student's name, a parent's phone number, a child's academic goals. We treat that information the way we would want our own family's information treated: collected only when needed, used only for the purpose it was given, and never sold to anyone. This policy applies to <strong>takshilajagadhri.com</strong>, our enquiry forms, and our student portal.
+          At <strong>Takshshila Jagadhri</strong>, families share their most personal details with us — a student's name, a parent's phone number, a child's academic goals. We treat that information the way we would want our own family's information treated: collected only when needed, used only for the purpose it was given, and never sold to anyone. This policy applies to <strong>takshilajagadhri.com</strong>, our enquiry forms, and our student portal.
         </p>
 
         <!-- 1 -->
         <div class="policy-section" id="s1">
           <h2><span class="sec-num">1</span> Who We Are</h2>
-          <p>Takshila Institute Jagadhri ("Takshila", "we", "us" or "our") is a coaching institute preparing students for IIT JEE, NEET and school foundation examinations, operating since 1998 from Jagadhri, Yamuna Nagar, Haryana.</p>
-          <p>For the purposes of India's <strong>Digital Personal Data Protection Act, 2023</strong>, Takshila Institute Jagadhri is the <strong>Data Fiduciary</strong> — meaning we decide why and how your personal data is processed, and we are accountable for it. Our registered address and contact details are given in <a href="#s14">Section 14</a>.</p>
+          <p>Takshshila Jagadhri ("Takshshila", "we", "us" or "our") is a coaching institute preparing students for IIT JEE, NEET and school foundation examinations, operating since 1998 from Jagadhri, Yamuna Nagar, Haryana.</p>
+          <p>For the purposes of India's <strong>Digital Personal Data Protection Act, 2023</strong>, Takshshila Jagadhri is the <strong>Data Fiduciary</strong> — meaning we decide why and how your personal data is processed, and we are accountable for it. Our registered address and contact details are given in <a href="#s14">Section 14</a>.</p>
           <p>By using this website, submitting an enquiry form, or enrolling with us, you agree to the practices described in this policy. If you do not agree with any part of it, please do not submit your information to us.</p>
         </div>
 
@@ -377,7 +396,7 @@ table.data-table td:first-child { font-weight: 600; color: var(--navy); white-sp
 
           <div class="callout warn">
             <i class="fas fa-triangle-exclamation"></i>
-            <p><strong>We never ask for payment details online.</strong> Takshila does not accept fees through this website. If you receive a call, message or link claiming to collect Takshila fees online, please verify it by calling us on <a href="tel:+918901484127">+91 89014 84127</a> before paying anything.</p>
+            <p><strong>We never ask for payment details online.</strong> Takshshila does not accept fees through this website. If you receive a call, message or link claiming to collect Takshshila fees online, please verify it by calling us on <a href="tel:+918901484127">+91 89014 84127</a> before paying anything.</p>
           </div>
         </div>
 
@@ -444,14 +463,14 @@ table.data-table td:first-child { font-weight: 600; color: var(--navy); white-sp
           <p>Each of these providers processes data under its own privacy policy. Clicking a social media icon or an external link takes you off our website — we are not responsible for the privacy practices of sites we do not operate.</p>
           <div class="callout info">
             <i class="fas fa-circle-info"></i>
-            <p>Our student portal at <strong>apps.takshilajagadhri.com</strong> is a separate login-protected system for enrolled students. Data there — attendance, test scores, study material access — is used purely for academic delivery and is visible only to the student, their parents, and authorised Takshila staff.</p>
+            <p>Our student portal at <strong>apps.takshilajagadhri.com</strong> is a separate login-protected system for enrolled students. Data there — attendance, test scores, study material access — is used purely for academic delivery and is visible only to the student, their parents, and authorised Takshshila staff.</p>
           </div>
         </div>
 
         <!-- 7 -->
         <div class="policy-section" id="s7">
           <h2><span class="sec-num">7</span> When We Share Information</h2>
-          <p>Your information stays within Takshila. We share it outside the institute only in these limited situations:</p>
+          <p>Your information stays within Takshshila. We share it outside the institute only in these limited situations:</p>
           <ul class="policy-list dash">
             <li><strong>With parents or guardians</strong> — a student's academic records, attendance and performance are always available to their parents.</li>
             <li><strong>With our service providers</strong> — our hosting company and communication tools, strictly to run the services described above, and only to the extent necessary.</li>
@@ -459,7 +478,7 @@ table.data-table td:first-child { font-weight: 600; color: var(--navy); white-sp
             <li><strong>Where the law requires it</strong> — in response to a valid order from a court, law enforcement or government authority.</li>
             <li><strong>To protect people</strong> — where sharing is genuinely necessary to protect the safety of a student, our staff or the public.</li>
           </ul>
-          <p>Everyone at Takshila who handles student data is instructed to keep it confidential and to access it only when their role requires it.</p>
+          <p>Everyone at Takshshila who handles student data is instructed to keep it confidential and to access it only when their role requires it.</p>
         </div>
 
         <!-- 8 -->
@@ -481,7 +500,7 @@ table.data-table td:first-child { font-weight: 600; color: var(--navy); white-sp
           <ul class="policy-list">
             <li>Our website is served over <strong>HTTPS</strong>, so information you type into the enquiry form is encrypted in transit.</li>
             <li>Enquiries are stored in a database that is <strong>not publicly accessible</strong>; reading them requires an authenticated staff login.</li>
-            <li>Access to student and enquiry records is limited to authorised Takshila staff who need it for their work.</li>
+            <li>Access to student and enquiry records is limited to authorised Takshshila staff who need it for their work.</li>
             <li>Database credentials are stored as protected secrets, never inside the public website code.</li>
             <li>Physical records at our centre are kept in the administrative office with restricted access.</li>
           </ul>
@@ -574,7 +593,7 @@ table.data-table td:first-child { font-weight: 600; color: var(--navy); white-sp
 
           <div class="grievance-card">
             <h3>Grievance &amp; Data Protection Contact</h3>
-            <p>Takshila Institute Jagadhri — Administration Office</p>
+            <p>Takshshila Jagadhri — Administration Office</p>
             <div class="grievance-rows">
               <a href="mailto:munish.goyal@takshilajagadhri.com" class="grievance-row">
                 <i class="fas fa-envelope"></i>
@@ -586,11 +605,11 @@ table.data-table td:first-child { font-weight: 600; color: var(--navy); white-sp
               </a>
               <div class="grievance-row">
                 <i class="fas fa-location-dot"></i>
-                <div><small>Visit us</small><b>2203, Shri Nagar Colony, Jagadhri, Yamuna Nagar, Haryana</b></div>
+                <div><small>Visit us</small><b>C4, 2203, Sri Nagar Colony, Civil Lines, Gomti Mohalla, Jagadhri, Haryana 135003</b></div>
               </div>
               <div class="grievance-row">
                 <i class="fas fa-clock"></i>
-                <div><small>Office hours</small><b>Monday – Saturday, 8 AM – 8 PM</b></div>
+                <div><small>Office hours</small><b>Mon – Sat, 10 AM – 7 PM; Sun, 8 AM – 12 PM</b></div>
               </div>
             </div>
           </div>
@@ -616,18 +635,14 @@ table.data-table td:first-child { font-weight: 600; color: var(--navy); white-sp
   <div class="container">
     <div class="footer-grid">
       <div class="footer-brand">
-        <img src="FINALLOGO.png" alt="Takshila Institute Jagadhri">
-        <p>Takshila Institute has been shaping the futures of IIT JEE &amp; NEET aspirants since 1998. Join our legacy of 25,000+ selections across India.</p>
+        <img src="logo-stacked-dark.png" alt="Takshshila Jagadhri">
+        <p>Takshshila Jagadhri has been shaping the futures of IIT JEE &amp; NEET aspirants since 1998. Join our legacy of 25,000+ selections across India.</p>
         <div class="footer-social">
-          <a href="#"><i class="fab fa-facebook-f"></i></a>
-          <a href="#"><i class="fab fa-instagram"></i></a>
-          <a href="#"><i class="fab fa-youtube"></i></a>
-          <a href="#"><i class="fab fa-telegram"></i></a>
-          <a href="#"><i class="fab fa-whatsapp"></i></a>
+          <a href="https://wa.me/918901484127" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
         </div>
         <div class="footer-cert">
           <div class="cert-badge"><i class="fas fa-certificate"></i> Est. 1998</div>
-          <div class="cert-badge"><i class="fas fa-star"></i> 4.8 Rated</div>
+          <div class="cert-badge"><i class="fas fa-star"></i> 4.9 on Google</div>
           <div class="cert-badge"><i class="fas fa-shield-alt"></i> Trusted Institute</div>
         </div>
       </div>
@@ -658,21 +673,18 @@ table.data-table td:first-child { font-weight: 600; color: var(--navy); white-sp
       <div class="footer-col">
         <h4>Contact Info</h4>
         <ul>
-          <li><a href="index.html#contact"><i class="fas fa-map-marker-alt"></i> 2203, Shri Nagar Colony, Jagadhri</a></li>
+          <li><a href="index.html#contact"><i class="fas fa-map-marker-alt"></i> C4, 2203, Sri Nagar Colony, Civil Lines, Jagadhri</a></li>
           <li><a href="tel:+918901484127"><i class="fas fa-phone"></i> +91 89014 84127</a></li>
           <li><a href="mailto:munish.goyal@takshilajagadhri.com"><i class="fas fa-envelope"></i> munish.goyal@takshilajagadhri.com</a></li>
-          <li><a href="#"><i class="fas fa-clock"></i> Mon–Sat: 8AM – 8PM</a></li>
+          <li><a><i class="fas fa-clock"></i> Mon–Sat: 10 AM – 7 PM<br>Sun: 8 AM – 12 PM</a></li>
           <li><a href="https://wa.me/918901484127"><i class="fab fa-whatsapp"></i> WhatsApp Us</a></li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
-      <p>© 2024 Takshila Institute Jagadhri. All Rights Reserved.</p>
+      <p>© 2024 Takshshila Jagadhri. All Rights Reserved.</p>
       <div class="footer-bottom-links">
         <a href="privacy-policy.html" class="active">Privacy Policy</a>
-        <a href="#">Terms of Use</a>
-        <a href="#">Refund Policy</a>
-        <a href="#">Sitemap</a>
       </div>
     </div>
   </div>
